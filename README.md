@@ -1,5 +1,4 @@
 # Global Connect - Professional Networking Platform
-
 A comprehensive full-stack professional networking and job portal platform built with React.js, Node.js, and MongoDB. Global Connect bridges the gap between job seekers and recruiters, providing a seamless experience for professional networking, job searching, and recruitment.
 
 ## 🌐 Live Demo
