@@ -65,7 +65,6 @@ A comprehensive full-stack professional networking and job portal platform built
 - **Axios** - HTTP client for API calls
 - **React Context** - State management
 - **Socket.io-client** - Real-time communication
-
 ### Backend
 - **Node.js** - Runtime environment
 - **Express.js** - Web framework
