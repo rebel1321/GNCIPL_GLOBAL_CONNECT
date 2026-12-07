@@ -75,7 +75,6 @@ A comprehensive full-stack professional networking and job portal platform built
 - **Cloudinary** - Image/video storage
 - **Socket.io** - Real-time features
 - **Bcrypt** - Password hashing
-
 ### DevOps & Deployment
 - **Vercel** - Frontend deployment
 - **Render** - Backend deployment
