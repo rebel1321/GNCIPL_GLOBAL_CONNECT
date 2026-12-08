@@ -80,9 +80,7 @@ A comprehensive full-stack professional networking and job portal platform built
 - **Render** - Backend deployment
 - **MongoDB Atlas** - Database hosting
 - **Cloudinary** - Media storage
-
 ## 📋 Prerequisites
-
 Before running this project, make sure you have:
 
 - **Node.js** (v16 or higher)
