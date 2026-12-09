@@ -82,7 +82,6 @@ A comprehensive full-stack professional networking and job portal platform built
 - **Cloudinary** - Media storage
 ## 📋 Prerequisites
 Before running this project, make sure you have:
-
 - **Node.js** (v16 or higher)
 - **npm** or **yarn**
 - **MongoDB** (local or Atlas)
