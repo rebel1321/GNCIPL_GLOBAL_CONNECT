@@ -88,7 +88,6 @@ Before running this project, make sure you have:
 - **Cloudinary Account** (for media uploads)
 
 ## ⚙️ Installation & Setup
-
 ### 1. Clone the Repository
 ```bash
 git clone https://github.com/rebel1321/GNCIPL_GLOBAL_CONNECT.git
