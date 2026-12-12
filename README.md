@@ -137,7 +137,6 @@ npm run dev
 ```
 
 ## 🏗️ Project Structure
-
 ```
 Global Connect/
 ├── backend/
