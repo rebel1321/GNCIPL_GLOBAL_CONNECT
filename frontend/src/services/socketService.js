@@ -40,7 +40,6 @@ class SocketService {
 
     return this.socket;
   }
-
   disconnect() {
     if (this.socket) {
       this.socket.disconnect();
@@ -48,7 +47,6 @@ class SocketService {
       this.connected = false;
     }
   }
-
   // Join a conversation room
   joinConversation(conversationId) {
     if (this.socket && this.connected) {
