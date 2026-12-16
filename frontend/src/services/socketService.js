@@ -27,7 +27,6 @@ class SocketService {
         this.socket.emit('join_user_room', userId);
       }
     });
-
     this.socket.on('disconnect', () => {
       console.log('Disconnected from server');
       this.connected = false;
