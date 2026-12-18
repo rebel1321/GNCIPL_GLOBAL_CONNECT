@@ -11,7 +11,6 @@ import RecruiterDashboard from './pages/RecruiterDashboard'
 import ProtectedRoute from './components/ProtectedRoute'
 
 function App() {
-
   return (
     <div>
       <Routes>
